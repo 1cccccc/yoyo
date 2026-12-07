@@ -1,0 +1,11 @@
+D:\Project\Rust\hello\internal\target\debug\deps\yaml_rust2-97720e96048523c8.d: C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\lib.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\char_traits.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\debug.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\emitter.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\parser.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\scanner.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\yaml.rs
+
+D:\Project\Rust\hello\internal\target\debug\deps\libyaml_rust2-97720e96048523c8.rmeta: C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\lib.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\char_traits.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\debug.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\emitter.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\parser.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\scanner.rs C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\yaml.rs
+
+C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\lib.rs:
+C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\char_traits.rs:
+C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\debug.rs:
+C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\emitter.rs:
+C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\parser.rs:
+C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\scanner.rs:
+C:\Users\libo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yaml-rust2-0.11.1\src\yaml.rs:

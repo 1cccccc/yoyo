@@ -1,0 +1,10 @@
+[package]
+name = "internal"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+config = "0.15.27"
+serde = { version = "1.0.229", features = ["derive"] }
+sea-orm = {version = "2.0.0-rc.37",features = ["sqlx-mysql", "sqlx-postgres", "runtime-tokio-rustls", "macros"]}
+url = {version = "2.5.8"}
